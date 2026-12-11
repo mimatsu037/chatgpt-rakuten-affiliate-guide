@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport">
+<meta content="#fff8f3" name="theme-color">
+<meta content="楽天の商品選びから、リール・ストーリーズ・紹介リンクまでを一つずつ進める実践ノート。" name="description">
+<title>Instagram×楽天アフィリエイト</title>
+<link href="style.css" rel="stylesheet">
+<style>
+/* Keep the original brushstroke signature and place the live title directly on the scene. */
+.restored-panel{text-align:center}
+.restored-panel>p,.honest-restored p{line-height:1.75;margin:12px 0}
+.restored-box{padding:14px;margin:16px 0;border:1px solid #e5c8b9;border-radius:14px;background:#fff8f2;color:#493e3c}
+.restored-box p+p{margin-top:9px}
+.legacy-types{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.legacy-types article{text-align:left;margin-block:8px}
+.legacy-types article:nth-child(2){background:#fcece4}
+.legacy-types ul{padding-left:1.25em;margin:8px 0;font-size:.95rem}
+.legacy-types li+li{margin-top:6px}
+.legacy-rates{margin:8px 0;display:grid;gap:8px}
+.legacy-rates>div{border-radius:8px;background:white;padding:7px}
+.legacy-rates dt{font-weight:750}
+.legacy-rates dd{margin:0;color:#874236;font-weight:900}
+.benefit-list.legacy-chapters li{padding-left:0}
+.benefit-list.legacy-chapters li::before{content:none}
+.honest-restored{background:#493e3c;color:#fff4eb}
+.honest-restored h2{text-align:center}
+.honest-questions{padding:12px 16px;background:#5f4f49;border-radius:12px;list-style:none}
+.honest-questions li+li{margin-top:6px}
+.final-line-button{display:grid;gap:2px;max-width:30rem;margin:18px auto 0;padding:12px;color:#fff;background:#13713f;border-radius:14px;text-decoration:none}
+.final-line-button span{font-size:.82rem}
+.final-offer{padding-bottom:4rem}
+@media(max-width:480px){.legacy-types{grid-template-columns:1fr;gap:0}}
+
+/* Match the reference offer's measured type scale; keep higher text contrast. */
+.benefits.restored-panel .book-kicker,.benefits.restored-panel .book-invite{font-size:.625rem;line-height:1.5}
+.benefits.restored-panel .book-kicker{font-weight:700}
+.benefits.restored-panel h2{font-size:1.125rem;font-weight:800;line-height:1.375}
+.benefits.restored-panel .legacy-chapters h3,.benefits.restored-panel .legacy-chapters li,.benefits.restored-panel .after h3{font-size:.75rem;font-weight:700;line-height:1.5}
+.benefits.restored-panel .book-summary{font-size:.6875rem;line-height:1.625}
+.benefits.restored-panel .after p,.benefits.restored-panel .note{font-size:.625rem;line-height:1.625}
+.benefits.restored-panel .book-support-tag,.final-line-button span{font-size:.5625rem;line-height:1.5}
+.benefits.restored-panel .book-support-tag,.final-line-button strong{font-weight:800}
+.final-line-button strong{font-size:.75rem;line-height:1.5}
+.benefits.restored-panel .book-invite,.benefits.restored-panel .book-summary,.benefits.restored-panel .after p,.benefits.restored-panel .note{color:#5c4941}
+.aid-flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;list-style:none;padding:0!important;margin:9px 0;color:#703f35}
+.aid-flow li{display:grid;justify-items:center;align-content:start;gap:4px;position:relative;text-align:center;padding:7px 3px;border-radius:9px;background:#f9e8da;font-size:.8rem;font-weight:700;line-height:1.25}
+.aid-flow li+li{margin-top:0}
+.aid-flow li+li::before{content:"›";position:absolute;top:50%;left:-6px;transform:translateY(-50%);font-weight:900;color:#925248}
+.legacy-types article:nth-child(2) .aid-flow li{background:#f4ded4}
+.aid-flow svg,.legacy-chapters svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+.honest-flow li{background:#fff0e2}
+.benefit-list.legacy-chapters li{display:grid;grid-template-columns:25px minmax(0,1fr);gap:8px;align-items:center;padding:5px 2px}
+.legacy-chapters svg{color:#864234;background:#f8e7db;border-radius:8px;padding:3px;width:24px;height:24px}
+@media(min-width:481px) and (max-width:565px){.aid-flow li{font-size:.75rem}}
+.opus-panel h2{line-height:1.45}.opus-panel>p{margin:.8rem 0}.opus-list{display:grid;gap:.6rem;text-align:left;list-style:none;padding:0}.opus-list li{background:#fff6ef;border:1px solid #efd8cc;padding:.65em .8em;border-radius:10px}.opus-list li::before{content:"✓";color:#a4473f;font-weight:900;margin-right:.5em}.opus-flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;padding:0;list-style:none;margin:1rem 0}.opus-flow li{text-align:center;background:#f9e8da;border-radius:11px;color:#703f35;padding:.6em .32em;line-height:1.35;font-size:.78rem;font-weight:700}.opus-flow b{display:block;letter-spacing:.08em;color:#a4473f;margin-bottom:.35em}.opus-types article h3{margin-bottom:.5em}.opus-types strong{display:block;margin-top:.5em;color:#8d4537;font-size:.9rem}.opus-stack{display:grid;gap:13px;margin-top:1rem}.opus-card{display:grid;grid-template-columns:2.4rem 1fr;gap:.7rem;border:1px solid #eed7cc;border-radius:14px;background:#fff9f4;padding:.9rem;color:#493e3c}.opus-card h3,.opus-facts h3{font-size:1rem;color:#834437;line-height:1.4}.opus-card p+ p{margin-top:.5em}.opus-number{align-self:start;background:#a4473f;color:#fff;width:2.2rem;aspect-ratio:1;display:grid;place-items:center;border-radius:50%;font-size:.8rem;letter-spacing:.08em;font-weight:900}.opus-facts>a,.opus-facts p a{text-decoration:underline}.opus-note{color:#7a493e;font-size:.9em}.opus-copy{margin-top:1rem;border:1px solid #e8c9bb;border-radius:14px;padding:.9rem;background:#fffaf6}.opus-copy pre{white-space:pre-wrap;font:inherit;font-size:.91rem;line-height:1.62;background:#faece3;border-radius:9px;padding:.8rem;margin:.5rem 0}.opus-button{border:0;border-radius:8px;background:#a4473f;color:#fff;font-weight:800;padding:.52rem .92rem}.opus-panel fieldset label{display:flex;gap:.55rem;align-items:baseline;line-height:1.45}.opus-panel fieldset input{flex:none}.opus-panel details summary{color:inherit}.opus-panel a{text-underline-offset:.2em}
+
+.guide-graphic{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:minmax(0,1fr);gap:.65rem;margin:1.1rem 0}
+.guide-graphic li{font-size:.875rem;padding:.65rem .16rem;min-width:0;overflow-wrap:anywhere}
+.guide-graphic li+li::before{left:-.64rem}
+.guide-graphic svg{width:30px;height:30px}
+.visual-step p{font-size:1rem;line-height:1.7;margin:.65rem 0}
+.visual-step h2{line-height:1.35;margin:.2rem 0 .65rem}
+.visual-step h3{font-size:1.03rem;line-height:1.45;margin:0 0 .55rem}
+.guide-box{padding:1rem;margin:.85rem 0;border:1px solid #e5c8b9;border-radius:14px;background:#fff7f1}
+.rule-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem}
+.rule-grid>div{background:#fff;border-radius:10px;padding:.65rem;border:1px solid #edded4}
+.rule-grid b{color:#814235;line-height:1.4;font-size:.96rem;display:block}
+.rule-grid p{margin:.28rem 0 0;font-size:.89rem;line-height:1.55}
+.ratio-demo{display:flex;align-items:center;justify-content:center;gap:.8rem;text-align:center;color:#793e32;font-weight:700}
+.ratio-demo span:not([aria-hidden]){background:#f0d7c9;display:grid;place-content:center;border-radius:.55rem;padding:.3rem .55rem}
+.wide-demo{width:46%;aspect-ratio:16/9}.tall-demo{width:min(31%,80px);aspect-ratio:9/16}.ratio-demo b{display:block;font-size:1.2rem}
+.ypp{text-align:center}.ypp>b,.ypp>span{display:block;margin-bottom:.45rem}
+.tool-cta{display:flex;width:fit-content;min-height:48px;align-items:center;justify-content:center;margin:.85rem auto .2rem;padding:.7rem 1.25rem;border-radius:12px;background:#873e35;color:#fff;font-weight:800;text-decoration:none;text-align:center;box-shadow:0 3px 0 #683029}
+.tool-cta:focus-visible{outline:3px solid #301d18;outline-offset:3px}
+.faq-guide details{border:1px solid #e5c8b9;border-radius:11px;padding:.65rem .8rem;margin:.65rem 0;background:#fff9f5}
+.faq-guide summary{font-weight:750;font-size:1rem;cursor:pointer}
+@media(max-width:390px){.guide-graphic{gap:.45rem}.guide-graphic li+li::before{left:-.44rem}.guide-graphic li{font-size:.8rem}.guide-graphic svg{width:24px;height:24px}}
+/* Mobile editorial measure and illustrated explanations. */
+.rules-stack{display:grid;gap:.7rem}
+.rule-card{background:#fff;border:1px solid #eddbd0;border-radius:12px;padding:.7rem .8rem}
+.rule-card h4{display:flex;align-items:center;gap:.55rem;margin:0;font-size:1.02rem;color:#793c31}
+.rule-card svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-linejoin:round;stroke-linecap:round;stroke-width:1.8;flex:none}
+.rule-card:nth-child(3){background:#fff5f3}.rule-card ul{margin:.4rem 0 .2rem;padding-left:1.25rem}
+.rule-card li{font-size:.91rem;line-height:1.55;margin-block:.27rem}
+.remove-rule{margin:.65rem 0 0;padding:.5rem .65rem;background:#f6e6df;border-radius:10px}.remove-rule p{font-size:.91rem;margin:0}
+.fork-chart{display:grid;grid-template-columns:1fr 1fr;gap:.45rem}
+.fork-chart article{background:#fff;border-radius:10px;padding:.6rem;border:1px solid #eddbd0}
+.fork-chart b,.fork-chart strong{display:block;color:#793c31;line-height:1.35}
+.fork-chart b{font-size:.88rem}.fork-chart strong{font-size:.88rem;margin:.4rem 0;border-bottom:1px solid #e7d4c7;padding-bottom:.35rem}
+.fork-chart p,.visual-step p.under-diagram{font-size:.875rem;line-height:1.58}
+.review-diagram{margin-inline:0}.review-diagram figcaption{font-weight:750;color:#793c31;margin-bottom:.65rem}
+.review-map{display:grid;grid-template-columns:minmax(58px,23%) 1fr;gap:.5rem;align-items:center}
+.screen-demo{aspect-ratio:9/16;padding:5px;border:2px solid #9c5d4b;border-radius:12px;background:#f5e0d6}
+.screen-demo svg{width:100%;height:100%;fill:none;stroke:#9c5d4b;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.review-map ol{margin:0;padding:0;list-style:none;display:grid;gap:.4rem;counter-reset:fig}
+.review-map li{position:relative;padding-left:1.4rem;counter-increment:fig;font-size:.88rem;line-height:1.52}
+.review-map li::before{content:counter(fig);position:absolute;left:0;top:.13rem;border-radius:50%;width:1rem;height:1rem;text-align:center;font-size:.67rem;font-weight:800;background:#985848;color:#fff}
+.review-map b,.review-map span{display:block}.review-map b{color:#793c31}
+.jp-unit{display:inline-block;max-width:100%;white-space:nowrap;vertical-align:baseline}
+@media(max-width:420px){.visual-step,.holo-example{padding-inline:.75rem}.guide-graphic li{overflow-wrap:normal}.fork-chart article{padding:.5rem .4rem}}
+@supports (word-break:auto-phrase){h2,h3,h4,summary,p,li{word-break:auto-phrase}}
+
+.soft-line{display:inline-block;white-space:nowrap}
+.edited-worries li p{min-width:0}
+@media(max-width:410px){.edited-worries li p{font-size:.91rem}.edited-worries>p{font-size:.86rem}}
+@media(max-width:340px){.soft-line{white-space:normal;word-break:normal}}
+.guide-illustration{margin:.9rem 0;background:#fbede3;border:1px solid #e9d3c7;border-radius:15px;padding:.85rem .65rem;text-align:center;color:#623d32}
+.guide-illustration figcaption{font-weight:800;font-size:1rem;margin-bottom:.5rem}
+.art-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.35rem;list-style:none;padding:0;margin:0}
+.art-steps li{display:grid;justify-items:center;align-content:start;line-height:1.35;min-width:0}
+.art-steps .mini-art{width:100%;max-width:101px;height:auto;display:block}
+.art-steps b{font-size:.8rem;line-height:1.25;color:#4d2f26}
+.art-steps small{margin-top:.25em;font-size:.72rem;color:#624539}
+.ratio-picture>.mini-art{width:min(100%,26rem);height:auto;display:block;margin:auto}
+.ratio-keys{display:flex;justify-content:space-around;font-size:.82rem}
+.visual-step p.quiet{font-size:.89rem;line-height:1.55}
+.gate-track{display:grid;grid-template-columns:1fr 1.18fr 1fr;align-items:center;gap:.35rem;position:relative}
+.gate-track::before{content:"";position:absolute;top:48%;left:14%;right:14%;border-top:2px dashed #b48270}
+.gate-track div{position:relative;z-index:1;padding:.4rem .2rem;border-radius:.75rem;background:#fff7f1}
+.gate-track span{display:block;font-size:1.6rem;color:#7a4839;line-height:1.25}
+.gate-track b{font-size:.85rem;white-space:nowrap}
+.gate-track .gate-door{border:2px solid #66917c;background:#f0f7ed}
+.gate-door span{color:#48755c}
+.quickfacts [data-icon]::before{content:attr(data-icon);display:grid;width:1.75rem;aspect-ratio:1;place-items:center;border-radius:50%;margin-bottom:.28rem;background:#f5ded0;color:#673e34;font-weight:900}
+.holo-example{font-variant-east-asian:normal;letter-spacing:0}
+.holo-example li{padding-left:0;word-break:auto-phrase}
+.holo-example .soft-line{max-width:100%}
+@media(max-width:420px){.rule-card{padding:.6rem .55rem}.rule-card li{font-size:.86rem}}
+.honest-story .honest-amount{display:block;color:#843d32}
+@media (max-width:560px){
+.honest-story{padding-inline:.85rem}
+.honest-story p{font-size:clamp(.79rem,3.65vw,1rem);line-height:1.85}
+.honest-story p>span,.honest-story p strong span{display:block}
+.honest-story p strong{display:block}.honest-story p b{font-weight:700}
+.honest-story .honest-amount{font-size:1.1em;font-weight:850}
+}</style><link href="theme.css" rel="stylesheet"><meta content="noindex" name="robots"><link href="upwork.css" rel="stylesheet"><style>.field{display:grid;gap:4px;min-width:0;font-size:.92rem;font-weight:650}.fields{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}.field input{min-width:0;width:100%;border:1px solid #ba9788;background:white;border-radius:8px;min-height:42px;padding:5px 8px;color:var(--ink);font:inherit;font-size:16px}.results{background:#f4e1d5;border-radius:11px;display:grid;gap:3px;padding:14px 16px;margin:12px 0}.results strong{color:#703531;font-size:1.18rem}
+#profit #calcform{margin:1em 0}#profit #calcform input{color:#42302d;border-color:#ba9788}
+#profit .secondary{border:1px solid #d9b8a6;border-radius:9px;background:#fffaf5;padding:8px 12px;min-height:44px;color:#874236}
+#profit #calcform .results{margin-block:14px}
+.shopee-guide .section>p{margin-block:.65rem}
+.shopee-guide .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5em;margin:.8em 0}
+.shopee-guide .tile{padding:8px;background:#f8e9df;border-radius:10px;min-width:0;font-size:.88rem}
+.shopee-guide .tile strong{display:block;color:#854333}.shopee-guide .icon{width:22px;height:22px;fill:none;stroke:#854333;stroke-width:1.7;display:block}
+.shopee-guide .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem;margin:1em 0}
+.shopee-guide .cards>div{background:#fffaf7;border:1px solid #ecd4c8;border-radius:10px;padding:12px}
+.shopee-guide .hint{border-left:4px solid #b87560;background:#fae9dd;border-radius:8px;padding:10px 12px}
+.shopee-guide .check label{display:flex;align-items:baseline;gap:.55em;margin:.6em 0}
+.shopee-guide .check input{accent-color:#854333}
+.shopee-guide .copy{white-space:nowrap;min-height:44px}
+.shopee-guide .foot{font-size:.88rem;color:#654d43}
+.shopee-guide .calc-example{font-weight:750}
+@media(max-width:440px){.shopee-guide .cards{grid-template-columns:1fr}}
+</style><style>
+:where(.shopee-guide,.story-card) p{line-break:strict;overflow-wrap:break-word}
+@supports(word-break:auto-phrase){.shopee-guide :where(p,li,h2,strong,small),.story-card p{word-break:auto-phrase}}
+.shopee-guide .map{background:#fff8f3;border:1px solid #ead0c2;border-radius:16px;padding:14px}
+.map figcaption,.equation figcaption{font-weight:800;color:#7b4436;font-size:1rem;margin:0 0 10px}
+.map ol{margin:0;padding:0;list-style:none;display:grid;gap:13px}
+.map li{list-style:none;position:relative;display:flex;align-items:center;gap:10px;background:#f4e1d6;border-radius:11px;padding:8px 10px;margin:0}
+.map li:not(:last-child)::after{content:"";position:absolute;bottom:-13px;left:26px;height:13px;border-left:2px solid #b5735c}
+.map svg{width:34px;height:34px;flex:none;background:#fff8f0;border-radius:9px;padding:4px;fill:none;stroke:#9b4f3e;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.map strong,.map small{display:block;line-height:1.45}.map small{font-size:.88rem;color:#65483d}
+.shopee-guide .equation{padding:15px;background:#fff5ef;border:1px solid #ead0c2;border-radius:16px}
+.equation div{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1.2fr);gap:4px;align-items:center;text-align:center}
+.equation span{border-radius:8px;background:white;padding:8px 2px;font-size:.72rem;font-weight:700;line-height:1.3}
+.equation b{display:block;font-size:1.06rem;margin-top:5px}.equation .answer{background:#8b4a39;color:white}.equation small{font-size:.74rem;color:#6d5149}
+.shopee-guide .realshot{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:12px;background:#f6e7dd;border-radius:15px;overflow:hidden;margin:16px 0}
+.shopee-guide .realshot img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 42%}
+.shopee-guide .realshot figcaption{padding-right:13px;color:#6a4539;font-size:.9rem;font-weight:650;line-height:1.6}
+.exampleline{border-radius:13px;background:#fff4e9;padding:12px 15px;margin:1rem 0}.exampleline span,.exampleline b{display:block}.exampleline span{font-size:.86rem;color:#604841}.exampleline b{margin-top:5px;color:#824632}
+.shopee-guide .hint p{margin-top:.4em}.shopee-guide .snippet pre{font-size:.9rem;line-height:1.65}
+@media(min-width:650px){.map ol{grid-template-columns:repeat(3,minmax(0,1fr))}.map li{display:grid;align-content:start}.map li:not(:last-child)::after{left:auto;right:-14px;bottom:auto;width:13px;height:0;border-left:0;border-top:2px solid #b5735c}.shopee-guide .realshot{grid-template-columns:1fr 1.8fr}}
+</style><link rel="stylesheet" href="shopee-visual.css"><style>.rk-confirm{margin:.6rem 0 0;color:#725144;font-size:.85rem;font-weight:700}.shopee-guide .picture-flow b{white-space:normal;overflow-wrap:anywhere}</style><style>
+.rk-card,.rk-story{display:grid;gap:.65rem;padding:0!important;list-style:none!important;margin:1rem 0}.rk-card{grid-template-columns:repeat(2,minmax(0,1fr))}.rk-story{grid-template-columns:repeat(5,minmax(0,1fr))}.rk-card li,.rk-story li{background:#fff4eb;border:1px solid #e8d4c8;border-radius:13px;min-width:0;padding:.56rem;color:#593a31}.rk-card span,.rk-story span{display:block;font-weight:800;color:#934938;font-size:.77rem}.rk-card strong,.rk-story strong{display:block;font-size:.91rem;line-height:1.45}.rk-card p,.rk-story p{margin:.36em 0 0!important;font-size:.83rem;line-height:1.55}.rk-story strong{font-size:.84rem}@media(max-width:500px){.rk-story{grid-template-columns:repeat(2,minmax(0,1fr))}.rk-story li:last-child{grid-column:span 2}}.rk-note{padding:.65rem;background:#fff7ef;border-radius:9px}
+</style><style>
+.pxv-board{display:grid;gap:10px;margin:1.1rem 0 1.15rem;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}.pxv-board.trio{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.pxv-board.stories-board{grid-template-columns:repeat(3,minmax(0,1fr))}.pxv-board figure{min-width:0;margin:0;position:relative;text-align:center;background:linear-gradient(155deg,#fff9f2,#f7e7dd);border:1px solid #e5cfc1;border-radius:15px;padding:8px 5px 10px;box-shadow:0 3px 5px #a5654220}.pxv-board .pxv-art{position:relative;max-width:180px;margin:auto}.pxv-art svg{display:block;width:100%;height:auto}.pxv-art span{position:absolute;left:1px;top:0;background:#8b4836;color:white;font-weight:750;border-radius:999px;padding:2px 6px;font-size:11px;line-height:1.4}.pxv-board b,.pxv-board small{display:block;line-height:1.43;word-break:normal;overflow-wrap:anywhere}.pxv-board b{font-size:clamp(.74rem,3.75vw,1.02rem);color:#57372c}.pxv-board small{font-size:.72rem;margin-top:3px;color:#695148}.pxv-board.chain figure:not(:last-child)::after{content:'›';position:absolute;z-index:1;right:-12px;top:43%;line-height:.95;background:#fff7f1;border:1px solid #e2c5b7;padding:0 2px 2px;color:#944a37;font-weight:900;border-radius:999px;font-size:1.15rem}.pxv-extra{margin:.7rem 0 1rem;border:1px solid #ebdcd0;border-radius:12px;background:#fffaf5;padding:.5rem .72rem}.pxv-extra>summary{font-size:.88rem;color:#703b30;font-weight:750;cursor:pointer;padding:.3rem 0}.pxv-extra[open]>summary{margin-bottom:.75rem}.pxv-original>.picture-flow:first-child{display:none}.pxv-photos{margin:.7rem 0 1rem}.pxv-photos .wide-photo{margin:0}.pxv-note{padding:8px 10px;font-size:.88rem;border-left:3px solid #a85c49;color:#6e4336;background:#fff7ef}.pxv-summaryline{font-size:.88rem;color:#63453a;font-weight:700;margin:.65rem 0!important}.pxv-board.quartet svg{max-width:150px;margin:auto}@media(max-width:420px){.pxv-board.stories-board{grid-template-columns:repeat(2,minmax(0,1fr))}.pxv-board.trio figure{padding-left:3px;padding-right:3px}.pxv-board.trio small{font-size:.69rem}}
+</style><style>
+.shopee-guide section.section{padding-block:20px;margin-block:9px}.shopee-guide section.section + section.section{margin-top:6px}.rk-prompt-card pre[hidden]{display:none!important}.rk-brief{margin:.75rem 0 1rem!important}
+.rk-compact{margin:.8rem 0 1rem!important;padding:0!important;list-style:none!important;display:grid;gap:6px}
+.rk-compact li{padding:.55rem .7rem;border-radius:10px;background:#fff3eb;border:1px solid #ecd7ca;line-height:1.55}
+.rk-compact strong{color:#713e32}.rk-compact li span{color:#874c3f;display:inline-block;font-weight:800;margin-right:.45em}
+.rk-prompt-card{display:grid;gap:.4rem}.rk-prompt-card p{margin:.15rem 0 .35rem!important}.rk-prompt-card .sn-head{gap:.5rem;flex-wrap:wrap}.rk-prompt-card .copy{min-height:44px}
+#prompt-manual{max-width:min(92vw,550px);width:100%;border:1px solid #e4c8b8;border-radius:16px;padding:14px;background:#fffaf4;color:#563a32}#prompt-manual textarea{display:block;width:100%;min-height:12em;max-height:50vh;margin:.5em 0;font-size:1rem}#prompt-manual::backdrop{background:#38292199}
+</style><style>
+body.rk-has-fixed-line{padding-bottom:calc(80px + env(safe-area-inset-bottom,0px))}
+.rk-has-fixed-line .sticky-line-link{white-space:normal;max-width:calc(100vw - 2rem)}
+.rk-prompt-card details{margin:.1rem 0 .15rem;text-align:left;background:#fffaf6;border:1px solid #e8cec1;border-radius:10px}
+.rk-prompt-card summary{cursor:pointer;color:#713e32;font-weight:750;min-height:44px;padding:.68rem .8rem;line-height:1.35;box-sizing:border-box}
+.rk-prompt-card details pre{margin:0 .75rem .75rem;white-space:pre-wrap;overflow-wrap:anywhere;text-align:left;max-width:100%}
+.rk-jump{display:flex;flex-wrap:wrap;justify-content:center;gap:.45rem;margin:.85rem auto}
+.rk-jump a{font-weight:750;font-size:.9rem;text-decoration:none;color:#713e32;background:#fff6ee;border:1px solid #e3bcaa;border-radius:99px;padding:.55rem .8rem}
+@media print{body.rk-has-fixed-line{padding-bottom:0}}
+</style>
+<link rel="stylesheet" href="rakuten-layout.css">
+</head>
+<body class="has-line-float rk-has-fixed-line">
+<main class="page" id="top">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="search" viewbox="0 0 32 32"><circle cx="13" cy="13" r="7"></circle><path d="m18 18 7 7"></path></symbol>
+<symbol id="calc" viewbox="0 0 32 32"><rect x="7" y="4" width="18" height="24" rx="3"></rect><path d="M11 10h10m-10 6h2m6 0h2m-10 5h2m6 0h2"></path></symbol>
+<symbol id="parcel" viewbox="0 0 32 32"><path d="m16 4 12 6v13l-12 6-12-6V10zm0 12v13M4 10l12 6 12-6M10 7l12 6v5"></path></symbol>
+</defs></svg>
+<header class="hero">
+<div class="minaguide-banner">
+<img alt="" fetchpriority="high" height="720" src="mina-line-banner-scene.webp" width="1280">
+<div class="minaguide-type">
+<div class="minaguide-cap"><svg aria-hidden="true" viewbox="0 0 26 22"><path d="M13 6L3 2v14l10 4 10-4V2L13 6v14" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2.2"></path></svg>初心者向け・コピペで進める保存版</div>
+<p>いつもの日用品から、<br>紹介する第一歩</p>
+<span class="minaguide-stamp">みな流</span>
+<h1><span>Instagram×楽天</span><span>アフィリエイト</span></h1>
+<svg aria-hidden="true" class="minaguide-petals" fill="#878e62" viewbox="0 0 190 22"><path d="M7 12q17-8 36-6L24 13q-8-2-17-1m12 0q4 10 14 7-7-6-14-7M28 8Q29 0 40 0q-4 8-12 8M183 12q-17-8-36-6l19 7q8-2 17-1m-12 0q-4 10-14 7 7-6 14-7m-9-4q-1-8-12-8 4 8 12 8"></path><circle cx="95" cy="10" r="1.7"></circle></svg>
+</div>
+</div>
+<div class="rk-intro-lines"><p class="intro"><span class="rk-unit">いつも使っている日用品を、</span><wbr><span class="rk-unit">リールとストーリーズで</span><wbr><span class="rk-unit">紹介してみよう。</span></p><p class="intro"><span class="rk-unit">商品探し・台本・</span><wbr><span class="rk-unit">1週間の予定に使える</span><wbr><span class="rk-unit">プロンプトつき。</span></p></div><p class="rk-jump"><a href="#flow">紹介の流れを見る</a><a href="#ai">プロンプトを使う</a></p>
+<a class="profile" href="https://www.instagram.com/mina_ai_fukugyo/">
+<img alt="" height="48" src="mina-avatar.png" width="48">
+<span><small>AI×SNSで在宅収入を叶える主婦</small><strong>みな</strong> <span class="handle">@mina_ai_fukugyo</span></span>
+</a>
+</header>
+<section aria-labelledby="benefits-title" class="section benefits restored-panel" id="line-benefits">
+<p class="eyebrow book-kicker"><span class="rk-unit">ノウハウを凝縮した</span><wbr><span class="rk-unit">限定デジタルブック</span></p>
+<h2 id="benefits-title">『AIマネタイズの教科書』</h2>
+<p class="book-invite">公式LINEで無料プレゼント中🎁</p>
+<a aria-label="公式LINEで無料で受け取る" class="line-banner" href="https://mimatsu037.github.io/line-link/"><img alt="AIマネタイズの教科書｜公式LINEで無料で受け取る" src="line-benefits-cta.jpg"></a>
+<div class="benefit-list legacy-chapters">
+<h3>📖 教科書の中身</h3>
+<ul>
+<li><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="12" cy="12" r="8"></circle><circle cx="12" cy="12" r="4"></circle><path d="M12 12l8-8"></path></svg><span><span class="rk-unit">第一章:</span> <span class="rk-unit">いま一番始めやすいAIマネタイズ手法</span></span></li>
+<li><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 5h16v11H9l-5 4zM8 9h8m-8 3h5"></path></svg><span><span class="rk-unit">第二章:</span> <span class="rk-unit">ChatGPT収益化プロンプト</span></span></li>
+<li><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"></path></svg><span><span class="rk-unit">第三章:</span> <span class="rk-unit">AIマネタイズ神テンプレート</span></span></li>
+<li><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M14 7a4 4 0 0 0-4 5l-5 5 2 2 5-5a4 4 0 0 0 5-4l-3 2-2-2z"></path></svg><span><span class="rk-unit">第四章:</span> <span class="rk-unit">マネタイズのための生成AIツール3選</span></span></li>
+<li><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 4v16h16M7 15l4-5 3 2 5-6m-4 0h4v4"></path></svg><span><span class="rk-unit">第五章:</span> <span class="rk-unit">AI×SNSで収益を生むリアル事例</span></span></li>
+</ul>
+</div><p class="book-summary">希望者には「AI収益化サポート会」もご案内。</p>
+</section>
+<section aria-labelledby="worries-title" class="section worries restored-panel edited-worries">
+<h2 id="worries-title"><span class="rk-unit">こんなお悩み</span><wbr><span class="rk-unit">ありませんか？</span></h2>
+<ul>
+<li><span aria-hidden="true">😰</span><p>毎月のやりくりに余裕がない。</p></li>
+<li><span aria-hidden="true">😰</span><p>子育て中で、外で働く時間が取れない。</p></li>
+<li><span aria-hidden="true">😰</span><p><span class="rk-unit">在宅で始めたいけど、</span><wbr><span class="rk-unit">何からやればいいか</span><wbr><span class="rk-unit">分からない。</span></p></li></ul>
+<figure class="rk-gen-photo"><img alt="スマホで紹介したい日用品を調べる、みなのイメージ" src="rk-ai-research.png" width="1536" height="1024" loading="lazy" decoding="async"></figure></section>
+<section aria-labelledby="story-title" class="section story">
+<div class="story-card">
+<img alt="MY STORY 私もずっと、仕方ないと思っていました。" src="my-story-banner.png">
+<h2 id="story-title">私も、家事と育児で<br>一日が終わっていました</h2>
+<p><span class="rk-unit">専業主婦の頃は、</span><wbr><span class="rk-unit">自分の欲しいものを</span><wbr><span class="rk-unit">買うにも</span><wbr><span class="rk-unit">夫に遠慮して、</span><strong class="story-marker">つい我慢していました。</strong></p>
+<p><strong class="story-marker">自分でも収入を作りたくて、</strong><span class="rk-unit">物販やハンドメイド、</span><wbr><span class="rk-unit">ポスティングにも挑戦。</span><wbr><span class="rk-unit">それでも、</span><wbr><span class="rk-unit">時間をかけた分だけ</span><wbr><span class="rk-unit">結果が出るわけでは</span><wbr><span class="rk-unit">ありませんでした。</span></p>
+<p><span class="rk-unit">AIも最初は、</span><wbr><span class="rk-unit">子どもの夜泣きを</span><wbr><span class="rk-unit">相談するくらい。</span><wbr><span class="rk-unit">少しずつ使い方を覚えて、</span><strong class="story-marker">暮らしの合間にできる仕事を増やしました。</strong></p>
+<p>だから、初めてのことでも、何から手をつければいいか分かる形で届けたい。<span class="rk-sentence">今回は、リールで知ってもらってから、ストーリーズを通して楽天に案内する順番をまとめました。</span></p>
+<p class="story-callout">最初は、リール1本とストーリーズ4枚からやってみよう。</p>
+</div>
+</section>
+<div class="upwork-flow shopee-guide"><nav aria-label="目次" class="toc"><a href="#rules">楽天のルール</a><a href="#flow">基本の3STEP</a><a href="#reel">リールの型</a><a href="#stories">5枚の構成</a><a href="#ideas">ネタ選び</a><a href="#ai">AIの指示文</a><a href="#start">最初の投稿</a></nav><section id="rules" class="section"><div class="step">最初に確認</div><h2><span class="rk-unit">楽天アフィリエイトの</span><wbr><span class="rk-unit">ルール</span></h2>
+<ul class="rk-compact">
+<li><span class="rk-unit">掲載する</span><wbr><span class="rk-unit">Instagramアカウントを</span><wbr><span class="rk-unit">楽天に登録。</span></li>
+<li><span class="rk-unit">DM・LINEや</span><wbr><span class="rk-unit">他人のコメント欄に</span><wbr><span class="rk-unit">紹介リンクを貼らない。</span><wbr><span class="rk-unit">公式リンクと</span><wbr><span class="rk-unit">使用OKの画像を使う。</span></li>
+<li><span class="rk-unit">商品提供・謝礼・</span><wbr><span class="rk-unit">投稿指定があれば</span><wbr><span class="rk-unit">PR表記。</span><wbr><span class="rk-unit">対象なら</span><wbr><span class="rk-unit">タイアップラベルも。</span></li>
+</ul><p class="rk-brief"><a href="https://affiliate.rakuten.co.jp/guideline/rule/" target="_blank" rel="noopener">楽天公式の禁止事項</a> ／ <a href="https://affiliate.rakuten.co.jp/guideline/stealth_marketing_regulation/" target="_blank" rel="noopener">PR・ラベルの案内</a></p></section><section id="flow" class="section"><div class="step">基本の3STEP</div><h2>リールから楽天までの流れ</h2><div class="pxv-board trio chain"><figure><div class="pxv-art"><span aria-hidden="true">01</span><svg viewBox="0 0 168 120" aria-hidden="true" fill="none" stroke="#684234" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="84" cy="59" rx="76" ry="54" fill="#f6e7db" stroke="none"/><rect x="48" y="13" width="77" height="98" rx="10" fill="#f8ebde"/><rect x="56" y="27" width="61" height="62" rx="7" fill="#e4b3a0"/><path d="m76 44 23 13-23 13z" fill="#fff9f2"/><path d="M66 99h39"/></svg></div><figcaption><b>リール</b><small>まず知ってもらう</small></figcaption></figure><figure><div class="pxv-art"><span aria-hidden="true">02</span><svg viewBox="0 0 168 120" aria-hidden="true" fill="none" stroke="#684234" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="84" cy="59" rx="76" ry="54" fill="#f6e7db" stroke="none"/><rect x="37" y="25" width="96" height="73" rx="14" fill="#fae7d7"/><path d="M67 50c8-12 18-8 18 3 0 9-12 15-12 15s-12-6-12-15c0-10 10-15 18-3" fill="#cf8a7d" stroke="none"/><path d="M95 45h25m-25 10h20m-65 28h69"/></svg></div><figcaption><b>ストーリーズ</b><small>本音レビュー</small></figcaption></figure><figure><div class="pxv-art"><span aria-hidden="true">03</span><svg viewBox="0 0 168 120" aria-hidden="true" fill="none" stroke="#684234" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="84" cy="59" rx="76" ry="54" fill="#f6e7db" stroke="none"/><path d="M36 56h94v49H36z" fill="#fff5e9"/><path d="M45 32h76l16 27H28z" fill="#df9e88"/><path d="M58 70h26v35H58zm37 0h22v18H95z" fill="#f2cbbc"/><path d="M50 55l7-21m15 21 3-21m18 21-2-21m23 21-7-21"/></svg></div><figcaption><b>楽天市場</b><small>リンクで案内</small></figcaption></figure></div><p class="rk-brief"><strong>リンクの貼り方：</strong>商品リンク作成画面で「SNSリンクを取得」→「Instagram」→ストーリーズのリンクスタンプに貼る。</p><p><a href="https://affiliate.rakuten.co.jp/info/" target="_blank" rel="noopener">楽天公式：SNSリンクの案内</a></p></section><section id="reel" class="section"><div class="step">リールの型</div><h2><span class="rk-unit">冒頭1秒から、</span><wbr><span class="rk-unit">ストーリーズへ</span></h2><ol class="reel-step-rail" aria-label="リールの組み立て方：4ステップ"><li><span class="reel-step-icon"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M5 7h22v14H15l-6 4v-4H5zM10 12h12m-12 4h8"/></svg></span><div class="reel-step-text"><p class="reel-step-label">STEP 1</p><h3>悩みを一言</h3><p class="reel-step-desc"><span>「朝の水筒の準備、</span><wbr><span>バタバタしませんか？」</span></p></div></li>
+<li><span class="reel-step-icon"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="4" width="18" height="24" rx="4"/><path d="m14 11 7 5-7 5z"/></svg></span><div class="reel-step-text"><p class="reel-step-label">STEP 2</p><h3>使うところを見せる</h3><p class="reel-step-desc"><span>手元や使用前後を映す。</span></p></div></li>
+<li><span class="reel-step-icon"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M8 16l5 5 11-11"/><circle cx="16" cy="16" r="12"/></svg></span><div class="reel-step-text"><p class="reel-step-label">STEP 3</p><h3>何が変わった？</h3><p class="reel-step-desc"><span>自分が実際に</span><wbr><span>感じたことを伝える。</span></p></div></li>
+<li><span class="reel-step-icon"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="7" width="24" height="18" rx="5"/><path d="M10 12h12m-12 4h8m-8 4h6"/></svg></span><div class="reel-step-text"><p class="reel-step-label">STEP 4</p><h3>ストーリーズへ案内</h3><p class="reel-step-desc"><span>「詳しくはストーリーズへ」</span></p></div></li></ol><figure class="rk-gen-photo"><img alt="商品を見ながらパソコンで投稿文を作る、みなのイメージ" src="rk-ai-writing.png" width="1536" height="1024" loading="lazy" decoding="async"></figure></section><section id="stories" class="section"><div class="step">ストーリーズの型</div><h2>本音と比較で、<br>買う前の迷いを減らす</h2><figure class="picture-flow" aria-label="本音を伝える、比べて見せる、リンクで案内"><ol><li><svg viewBox="0 0 120 110" aria-hidden="true" fill="#f6dcd0" stroke="#56392f" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="60" cy="55" rx="49" ry="47" fill="#fff2e9" stroke="none"/><path d="M28 37h64v36H58L47 84V73H28z"/><path d="M41 48h38m-38 10h32"/></svg><b>本音を伝える</b></li><li class="flow-arrow" aria-hidden="true">›</li><li><svg viewBox="0 0 120 110" aria-hidden="true" fill="#f6dcd0" stroke="#56392f" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="60" cy="55" rx="49" ry="47" fill="#fff2e9" stroke="none"/><circle cx="60" cy="56" r="25"/><path d="m48 55 9 9 16-18" stroke-width="5"/></svg><b>比べて見せる</b></li><li class="flow-arrow" aria-hidden="true">›</li><li><svg viewBox="0 0 120 110" aria-hidden="true" fill="#f6dcd0" stroke="#56392f" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="60" cy="55" rx="49" ry="47" fill="#fff2e9" stroke="none"/><path d="m38 52 17-17a12 12 0 0 1 17 17l-8 8m12-1-15 15a12 12 0 0 1-17-17l8-8m-2 14l19-19" stroke-width="4"/></svg><b>リンクで案内</b></li></ol></figure>
+<div class="story-carousel" role="region" aria-label="ストーリーズ5枚の見本">
+<ol class="story-slides" tabindex="0" aria-label="ストーリーズ見本 全5枚"><li class="story-slide" aria-label="1枚目：商品を見せる"><div class="story-mock">
+<div class="story-mock-bars" aria-hidden="true"><i class="filled"></i><i class="rest"></i><i class="rest"></i><i class="rest"></i><i class="rest"></i></div><span class="story-mock-count">1枚目</span>
+<svg class="story-mock-art" aria-hidden="true" viewBox="0 0 140 110" fill="none" stroke="#86503f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="70" cy="55" rx="65" ry="50" fill="#f3dacf" stroke="none"/><rect x="35" y="16" width="70" height="76" rx="12" fill="#fff9f4"/><path d="M35 69l19-16 11 9 10-10 30 24M65 35l19 10-19 10z" fill="#d6987f"/></svg>
+<div class="story-mock-text"><h3><span class="rk-unit">リールで紹介した</span><wbr><span class="rk-unit">商品を見せる</span></h3><p><span class="rk-unit">使っている場面が</span><wbr><span class="rk-unit">伝わるカットから。</span></p></div></div></li><li class="story-slide" aria-label="2枚目：本音を伝える"><div class="story-mock">
+<div class="story-mock-bars" aria-hidden="true"><i class="filled"></i><i class="filled"></i><i class="rest"></i><i class="rest"></i><i class="rest"></i></div><span class="story-mock-count">2枚目</span>
+<svg class="story-mock-art" aria-hidden="true" viewBox="0 0 140 110" fill="none" stroke="#86503f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="70" cy="55" rx="65" ry="50" fill="#f3dacf" stroke="none"/><rect x="23" y="20" width="94" height="70" rx="14" fill="#fff9f4"/><path d="M67 27v56M34 52l7 7 15-17M79 51h25"/></svg>
+<div class="story-mock-text"><h3><span class="rk-unit">良い点も</span><wbr><span class="rk-unit">微妙な点も</span><wbr><span class="rk-unit">伝える</span></h3><p><span class="rk-unit">どんな人に</span><wbr><span class="rk-unit">向いているかも、</span><wbr><span class="rk-unit">実際に使った</span><wbr><span class="rk-unit">感想で。</span></p></div></div></li><li class="story-slide" aria-label="3枚目：比べて見せる"><div class="story-mock">
+<div class="story-mock-bars" aria-hidden="true"><i class="filled"></i><i class="filled"></i><i class="filled"></i><i class="rest"></i><i class="rest"></i></div><span class="story-mock-count">3枚目</span>
+<svg class="story-mock-art" aria-hidden="true" viewBox="0 0 140 110" fill="none" stroke="#86503f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="70" cy="55" rx="65" ry="50" fill="#f3dacf" stroke="none"/><rect x="23" y="26" width="41" height="58" rx="10" fill="#fff9f4"/><rect x="76" y="26" width="41" height="58" rx="10" fill="#f2cfbd"/><path d="M86 56l6 6 13-16M32 56h23"/></svg>
+<div class="story-mock-text"><h3><span class="rk-unit">これを選んだ</span><wbr><span class="rk-unit">理由を伝える</span></h3><p><span class="rk-unit">サイズや</span><wbr><span class="rk-unit">使いやすさなど、</span><wbr><span class="rk-unit">比べたポイントを</span><wbr><span class="rk-unit">ひとつ。</span></p></div></div></li><li class="story-slide" aria-label="4枚目：楽天へ案内"><div class="story-mock">
+<div class="story-mock-bars" aria-hidden="true"><i class="filled"></i><i class="filled"></i><i class="filled"></i><i class="filled"></i><i class="rest"></i></div><span class="story-mock-count">4枚目</span>
+<svg class="story-mock-art" aria-hidden="true" viewBox="0 0 140 110" fill="none" stroke="#86503f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="70" cy="55" rx="65" ry="50" fill="#f3dacf" stroke="none"/><rect x="20" y="34" width="100" height="44" rx="22" fill="#fff9f4"/><path d="m53 53 10-10a8 8 0 0 1 11 11l-5 5m11-1-10 10a8 8 0 0 1-11-11l5-5m-2 10 12-12"/></svg>
+<div class="story-mock-text"><h3><span class="rk-unit">リンクスタンプを</span><wbr><span class="rk-unit">貼る</span></h3><p><span class="rk-unit">楽天の紹介リンクを</span><wbr><span class="rk-unit">貼って、</span><wbr><span class="rk-unit">「楽天で見る」と</span><wbr><span class="rk-unit">ひとこと。</span></p></div></div></li><li class="story-slide" aria-label="5枚目：疑問に答える"><div class="story-mock">
+<div class="story-mock-bars" aria-hidden="true"><i class="filled"></i><i class="filled"></i><i class="filled"></i><i class="filled"></i><i class="filled"></i></div><span class="story-mock-count">5枚目</span>
+<svg class="story-mock-art" aria-hidden="true" viewBox="0 0 140 110" fill="none" stroke="#86503f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="70" cy="55" rx="65" ry="50" fill="#f3dacf" stroke="none"/><path d="M36 30h68a10 10 0 0 1 10 10v32a10 10 0 0 1-10 10H64L49 94V82H36a10 10 0 0 1-10-10V40a10 10 0 0 1 10-10z" fill="#fff9f4"/><path d="M63 48a8 8 0 1 1 12 8c-4 3-5 4-5 8m0 8h.1"/></svg>
+<div class="story-mock-text"><h3><span class="rk-unit">買う前の疑問に</span><wbr><span class="rk-unit">答える</span></h3><p><span class="rk-unit">サイズや</span><wbr><span class="rk-unit">お手入れなど、</span><wbr><span class="rk-unit">よくある疑問を</span><wbr><span class="rk-unit">先回り。</span></p></div></div></li></ol>
+<div class="story-slide-controls"><button type="button" data-shift="-1" disabled>前へ</button><span role="status" class="slide-page">1 / 5</span><button type="button" data-shift="1">次へ</button></div>
+</div></section><section id="ideas" class="section"><div class="step">ネタ選び</div><h2>家でふだん使うものから</h2><p class="rk-example-label">例えば…</p>
+<ul class="rk-compact">
+<li><strong>子育て・時短：</strong><span class="rk-unit">朝の支度や</span><wbr><span class="rk-unit">家事がラクになったもの。</span></li>
+<li class="rk-idea-item"><strong><span class="rk-unit">購入レビュー・</span><wbr><span class="rk-unit">美容・ガジェット</span></strong><span><span class="rk-unit">また買いたいと思った</span><wbr><span class="rk-unit">理由を一言。</span></span></li>
+</ul></section><section id="ai" class="section"><div class="step">AIで時短する3STEP</div><h2>ChatGPTにそのままコピペ</h2><figure class="picture-flow" aria-label="商品リサーチ、台本とストーリーズ、1週間の予定"><ol><li><svg viewBox="0 0 120 110" aria-hidden="true" fill="#f6dcd0" stroke="#56392f" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="60" cy="55" rx="49" ry="47" fill="#fff2e9" stroke="none"/><rect x="38" y="24" width="44" height="63" rx="8"/><path d="m54 42 16 13-16 13z" fill="#e9a778"/><path d="M54 78h12"/></svg><b>商品リサーチ</b></li><li class="flow-arrow" aria-hidden="true">›</li><li><svg viewBox="0 0 120 110" aria-hidden="true" fill="#f6dcd0" stroke="#56392f" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="60" cy="55" rx="49" ry="47" fill="#fff2e9" stroke="none"/><rect x="29" y="35" width="62" height="47" rx="7"/><path d="M29 50h62M43 28v13m32-13v13m-33 22h8m8 0h8m8 0h8m-40 10h8m8 0h8"/></svg><b>台本とストーリーズ</b></li><li class="flow-arrow" aria-hidden="true">›</li><li><svg viewBox="0 0 120 110" aria-hidden="true" fill="#f6dcd0" stroke="#56392f" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="60" cy="55" rx="49" ry="47" fill="#fff2e9" stroke="none"/><circle cx="60" cy="56" r="25"/><path d="m48 55 9 9 16-18" stroke-width="5"/></svg><b>1週間の予定</b></li></ol></figure><div class="rk-prompt-card"><div class="rk-prompt-step"><strong>STEP 1｜商品をリサーチ</strong><p><span class="rk-unit">1,000〜8,000円・</span><wbr><span class="rk-unit">レビュー100件以上・</span><wbr><span class="rk-unit">★4.0以上の商品を10件。</span><wbr><span class="rk-unit">価格とレビューは</span><wbr><span class="rk-unit">楽天で確認。</span></p></div>
+<details><summary><span class="rk-summary-text"><span class="rk-unit">楽天の商品を探す</span><wbr><span class="rk-unit">プロンプト</span></span><span class="rk-chevron" aria-hidden="true"></span></summary><div class="rk-prompt-body"><button type="button" class="copy" data-copy="p0">全文をコピー</button><pre id="p0">楽天市場から、次の条件をすべて満たす商品を10件探してください。
+価格は1,000〜8,000円、レビュー100件以上、平均評価は★4.0以上。
+カテゴリは子育て・時短・日用品・美容のいずれかです。
+
+各候補は「商品名｜価格｜レビュー件数」の順で一覧にしてください。
+楽天の商品ページで条件を確認し、確認できない数字は推測しないでください。検索できない場合や10件揃わない場合は、架空の商品を足さず、その旨を伝えてください。</pre></div></details></div><div class="rk-prompt-card"><div class="rk-prompt-step"><strong>STEP 2｜投稿文をつくる</strong><p><span class="rk-unit">選んだ商品と</span><wbr><span class="rk-unit">使った感想を入れると、</span><wbr><span class="rk-unit">リール台本と</span><wbr><span class="rk-unit">ストーリーズ5枚の</span><wbr><span class="rk-unit">下書きができる。</span></p></div>
+<details><summary><span class="rk-summary-text"><span class="rk-unit">リールとストーリーズを作る</span><wbr><span class="rk-unit">プロンプト</span></span><span class="rk-chevron" aria-hidden="true"></span></summary><div class="rk-prompt-body"><button type="button" class="copy" data-copy="p1">全文をコピー</button><pre id="p1">次の商品を、30〜40代の主婦・ワーママに紹介するInstagramリール台本と、ストーリーズ5枚分の文章を作成してください。
+
+商品名［　］／価格［　］円／確認した特徴［　］
+伝えられる実際の使用感［　］
+
+リールは、①最初の1秒で対象者の悩みを言う ②使っている場面が浮かぶように商品を見せる ③使用後のメリットを3つ伝える ④詳しくはストーリーズへ案内する、の順にしてください。
+
+ストーリーズは、1枚目＝リールから自然につなぐ、2枚目＝良い点・微妙な点・向いている人を正直に伝える、3枚目＝他と比べてこれを選んだ理由、4枚目＝リンクスタンプに載せる一言、5枚目＝買う前に不安な点を先回りして答える、の順です。
+親しみやすい話し言葉で、売り込みっぽくしないでください。書ける根拠が足りない点は、体験を作らず「要確認」と記してください。</pre></div></details></div><div class="rk-prompt-card"><div class="rk-prompt-step"><strong><span class="rk-unit">STEP 3｜</span><wbr><span class="rk-unit">1週間の投稿予定を組む</span></strong><p><span class="rk-unit">お買い物マラソンの</span><wbr><span class="rk-unit">日程を入れて、</span><wbr><span class="rk-unit">1日1本の予定表を</span><wbr><span class="rk-unit">つくる。</span></p></div>
+<details><summary><span class="rk-summary-text"><span class="rk-unit">1週間の投稿予定を作る</span><wbr><span class="rk-unit">プロンプト</span></span><span class="rk-chevron" aria-hidden="true"></span></summary><div class="rk-prompt-body"><button type="button" class="copy" data-copy="p2">全文をコピー</button><pre id="p2">楽天のお買い物マラソン［　月　日〜　月　日］に合わせて、30〜40代のワーママ向けのInstagram投稿を1週間分考えてください。
+紹介するのは、日用品・子育て用品・美容・時短家電のいずれか。
+リールまたはストーリーズを1日1本とし、曜日ごとにテーマを変えてください。
+「曜日｜形式（リール／ストーリーズ）｜投稿テーマ｜商品ジャンル｜投稿の狙い」を表にしてください。イベントの日付は入力どおりとし、未確認の開催日は補わないでください。</pre></div></details></div><figure class="rk-gen-photo"><img alt="ノートで投稿スケジュールを確認する、みなのイメージ" src="rk-ai-planning.png" width="1536" height="1024" loading="lazy" decoding="async"></figure></section><section id="start" class="section"><div class="step">まとめ</div><h2>最初は1商品だけでOK</h2><figure class="picture-flow" aria-label="リール1本、ストーリーズ4枚、ハイライト保存"><ol><li><svg viewBox="0 0 120 110" aria-hidden="true" fill="#f6dcd0" stroke="#56392f" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="60" cy="55" rx="49" ry="47" fill="#fff2e9" stroke="none"/><path d="M60 26v56m-27-28h54M41 35l38 38m0-38L41 73"/><circle cx="60" cy="54" r="14" fill="#e9a778"/></svg><b>リール1本</b></li><li class="flow-arrow" aria-hidden="true">›</li><li><svg viewBox="0 0 120 110" aria-hidden="true" fill="#f6dcd0" stroke="#56392f" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="60" cy="55" rx="49" ry="47" fill="#fff2e9" stroke="none"/><path d="M31 43h58v34H31zm0 0 29 15 29-15M60 58v19m-29-34 29-13 29 13"/></svg><b>ストーリーズ4枚</b></li><li class="flow-arrow" aria-hidden="true">›</li><li><svg viewBox="0 0 120 110" aria-hidden="true" fill="#f6dcd0" stroke="#56392f" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="60" cy="55" rx="49" ry="47" fill="#fff2e9" stroke="none"/><circle cx="55" cy="50" r="20"/><path d="m70 64 16 16M44 50h20"/></svg><b>ハイライト保存</b></li></ol></figure><p class="rk-brief">リール1本とストーリーズ4枚からスタート。<span class="rk-sentence">ストーリーズはハイライトに保存。</span><span class="rk-sentence">商品情報や使用感、リンクと投稿は最後に自分で確認してね。</span></p></section></div><section aria-labelledby="honest-title" class="section honest-restored">
+<h2 id="honest-title">⚠️ 正直にお伝えします。</h2>
+
+
+
+
+
+
+<p>AIが候補を出しても、紹介するだけで報酬が発生するわけではありません。<br>AIは準備に使って、使用感や商品情報は自分で確認。まずは手元にある1品から始めてみてね。</p><div class="restored-box honest-story">
+<h3>💔 実は私も、大失敗だらけでした</h3>
+<p><span>私自身、過去に自己流で</span><span>副業に手を出し、なんと</span><strong class="honest-amount">150万円ものお金を失う</strong><span>という痛い経験をしています。</span></p>
+<p><span>「私には才能がないんだ…」と</span><span>お布団の中で一人泣いた夜は</span><span>数え切れません。</span></p>
+<p><span>そこから必死に試行錯誤し、</span><span>ようやく見つけたのが</span><strong><span>「AIを賢く活用し、</span><span>手堅くお家で収入を作るための</span></strong><span><b>『実践ノウハウと神テンプレート』」</b>でした。</span></p>
+<p><span>私と今のあなたの違いは、</span><span>才能ではありません。</span><strong><span>「型を知っているかどうか、</span><span>失敗を避けるコツを知っているかどうか」</span></strong><span>という部分が大きいと感じています。</span></p>
+</div></section>
+<section aria-labelledby="final-benefits-title" class="section benefits restored-panel final-offer">
+<h2 id="final-benefits-title">『AIマネタイズの教科書』</h2>
+<p class="book-invite">公式LINEで無料プレゼント中🎁</p>
+<a aria-label="公式LINEで無料で受け取る" class="line-banner" href="https://mimatsu037.github.io/line-link/"><img alt="AIマネタイズの教科書｜公式LINEで無料で受け取る" src="line-benefits-cta.jpg"></a>
+<div class="benefit-list legacy-chapters">
+<h3>📖 教科書の中身を少しだけご紹介！</h3>
+<ul>
+<li><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="12" cy="12" r="8"></circle><circle cx="12" cy="12" r="4"></circle><path d="M12 12l8-8"></path></svg><span><span class="rk-unit">第一章:</span> <span class="rk-unit">いま一番始めやすいAIマネタイズ手法</span></span></li>
+<li><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 5h16v11H9l-5 4zM8 9h8m-8 3h5"></path></svg><span><span class="rk-unit">第二章:</span> <span class="rk-unit">ChatGPT収益化プロンプト</span></span></li>
+<li><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"></path></svg><span><span class="rk-unit">第三章:</span> <span class="rk-unit">AIマネタイズ神テンプレート</span></span></li>
+<li><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M14 7a4 4 0 0 0-4 5l-5 5 2 2 5-5a4 4 0 0 0 5-4l-3 2-2-2z"></path></svg><span><span class="rk-unit">第四章:</span> <span class="rk-unit">マネタイズのための生成AIツール3選</span></span></li>
+<li><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 4v16h16M7 15l4-5 3 2 5-6m-4 0h4v4"></path></svg><span><span class="rk-unit">第五章:</span> <span class="rk-unit">AI×SNSで収益を生むリアル事例</span></span></li>
+</ul>
+</div>
+<p class="book-summary">150万円の損失からようやく掴み取った、<br><span class="rk-unit">「寝かしつけ後の30分が</span><wbr><span class="rk-unit">"収入を生む時間"に変わる</span><wbr><span class="rk-unit">実践マニュアル」を</span><wbr><span class="rk-unit">一冊に詰め込みました。</span></p>
+<aside class="after">
+<span class="eyebrow book-support-tag">特別企画</span>
+<h3>希望者限定『AI収益化サポート会』の実施</h3>
+<p><span class="rk-unit">LINE読者様限定で、</span><wbr><span class="rk-unit">お家で安全に進められる</span><wbr><span class="rk-unit">特別なサポート会を</span><wbr><span class="rk-unit">ご案内しています🌱</span></p>
+</aside>
+
+</section>
+<section aria-labelledby="openchat-title" class="section openchat" id="openchat">
+<p class="eyebrow">Instagramだけでは伝えきれない</p>
+<h2 id="openchat-title"><span class="keep">AI×SNSの話を、</span><span class="keep">もっと詳しく</span></h2>
+<p class="openchat-name"><span class="keep">無料オープンチャット</span><span class="title-line keep">「みな AI×SNS活用術」</span></p>
+<p class="next-work"><span class="rk-unit">日々の気付きや</span><wbr><span class="rk-unit">インスタでは伝えきれない</span><wbr><span class="rk-unit">話をシェア！</span></p>
+<div class="benefit-list">
+<h3>オプチャで発信すること</h3>
+<ul>
+<li><span class="keep">AIの使い方・SNSの活用法</span></li>
+<li><span class="keep">おうちワークのはじめ方</span></li>
+<li><span class="keep">実際に試したこと・失敗談</span></li>
+</ul>
+</div>
+<a aria-label="無料オープンチャット みな AI×SNS活用術に参加する" class="line-banner" href="https://line.me/ti/g2/-iZ9LBnhq6PqtsV0tf52ID7_K5QNRmfn5Hqesg?utm_source=invitation&amp;utm_medium=link_copy&amp;utm_campaign=default">
+<img alt="" decoding="async" height="765" loading="lazy" src="openchat-mina-portrait-floral.webp" width="1360">
+</a>
+<p class="note"><span class="keep">画像をタップすると</span><span class="keep">オープンチャットが開きます。</span></p>
+</section>
+<footer><p>楽天・Instagramの公式資料ではありません。収益を保証するものではありません。</p>
+<a href="https://www.instagram.com/mina_ai_fukugyo/">Instagram @mina_ai_fukugyo</a>
+<p>みな｜AI×SNSで在宅収入を叶える主婦</p>
+<p>© 2026 みな. All Rights Reserved.</p>
+</footer>
+</main>
+<a class="sticky-line-link" href="https://mimatsu037.github.io/line-link/">公式LINEで5大特典を受け取る</a>
+<div class="sr-only" id="copy-status" role="status"></div>
+<p id="status" role="status" style="position:absolute;left:-9999px"></p><dialog id="prompt-manual" aria-labelledby="prompt-manual-title"><strong id="prompt-manual-title">指示文を手動でコピー</strong><textarea aria-label="指示文" readonly></textarea><form method="dialog"><button type="submit">閉じる</button></form></dialog><script>
+for(const b of document.querySelectorAll('[data-copy]'))b.addEventListener('click',async()=>{
+  const status=document.querySelector('#copy-status'), target=document.getElementById(b.dataset.copy);
+  try{await navigator.clipboard.writeText(target.textContent);b.textContent='コピーしました';status.textContent='指示文をコピーしました。';setTimeout(()=>b.textContent='全文をコピー',2200);}
+  catch{const d=document.querySelector('#prompt-manual'),t=d.querySelector('textarea');t.value=target.textContent;d.showModal();t.focus();t.select();status.textContent='指示文を選択しました。メニューからコピーできます。';}
+});
+for(const carousel of document.querySelectorAll('.story-carousel')){
+  const track=carousel.querySelector('.story-slides'), slides=[...track.children];
+  const label=carousel.querySelector('.slide-page'), prev=carousel.querySelector('[data-shift="-1"]'), next=carousel.querySelector('[data-shift="1"]');
+  const offset=el=>el.offsetLeft;
+  const current=()=>slides.reduce((best,el,i)=>Math.abs(offset(el)-track.scrollLeft)<Math.abs(offset(slides[best])-track.scrollLeft)?i:best,0);
+  const sync=()=>{const i=current();label.textContent=(i+1)+' / '+slides.length;prev.disabled=i===0;next.disabled=i===slides.length-1;};
+  const go=step=>{const el=slides[Math.min(slides.length-1,Math.max(0,current()+step))];track.scrollTo({left:offset(el),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});};
+  prev.addEventListener('click',()=>go(-1));next.addEventListener('click',()=>go(1));
+  track.addEventListener('scroll',sync,{passive:true});window.addEventListener('resize',sync);
+  track.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();go(e.key==='ArrowLeft'?-1:1);}});
+  sync();
+}
+</script></body></html>
